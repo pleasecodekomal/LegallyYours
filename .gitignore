@@ -1,0 +1,70 @@
+# Virtual Environment
+.venv/
+
+# Generated directory tree file
+structure.txt
+
+# Python Caches
+__pycache__/
+*.pyc
+
+# Optional: Presentation files
+*.pptx
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Build/distribution
+build/
+dist/
+*.egg-info/
+
+# IDEs
+.vscode/
+.idea/
+
+# Environment variables
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# Ignore model weights and checkpoints
+*.safetensors
+*.pt
+*.bin
+*.pth
+ml/ml_service/model/checkpoint-*/
+
+model.zip
+
+# Virtual Environment
+.venv/
+
+# Temp files
+structure.txt
+__pycache__/
+*.pyc
+
+# ML Models and Weights
+*.safetensors
+*.pt
+*.bin
+*.pth
+checkpoint-*/
+ml/ml_service/model/checkpoint-*/

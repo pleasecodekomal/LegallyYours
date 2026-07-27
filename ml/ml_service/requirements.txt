@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+transformers
+torch
+pydantic
+datasets
+scikit-learn
+pymongo
+python-dotenv
